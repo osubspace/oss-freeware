@@ -1,0 +1,79 @@
+Open SubSpace client, Open SubSpace zone server and Open SubSpace bot
+Continuum-capable builds — Freeware licence
+
+Version 1, 27 November 2026.
+
+Copyright (c) 2026 The Open SubSpace authors.
+
+
+0. Scope, and what this licence is not.
+
+   This licence covers three pre-built programs: the Continuum-capable builds
+   of the Open SubSpace client (oss-client), the Open SubSpace zone server
+   (oss-server) and the Open SubSpace bot (oss-bot). It covers those programs
+   and nothing else that is distributed with them.
+
+   It is not an open-source licence and is not offered as one. The complete
+   source code of these builds is not published, and clause 2 does not let
+   you pass on a modified copy. Either one of those on its own puts these
+   terms outside the Open Source Definition.
+
+   It does not change the licence of anything else. The project's source
+   repositories keep their own terms: oss-core under the MIT licence,
+   oss-server and oss-client under GPL-2.0-or-later. A program you build from
+   those repositories is governed by those licences and not by this one. This
+   licence stands beside them and replaces none of them.
+
+1. Use.
+
+   You may use these programs for any purpose, on any number of machines, at no
+   charge from us.
+
+2. Redistribution.
+
+   You may pass these programs on, free or for a charge, and you may repackage
+   them as an installer, an archive or a distribution package. Two conditions
+   only: the programs themselves must be unmodified, and this licence and the
+   accompanying notices file must travel with them.
+
+   This is a condition on what you pass on. It is not a restriction on what you
+   do with your own copy.
+
+3. Source.
+
+   These builds are made from the public source repositories named in clause
+   0 together with a module whose source is not published. The source of the
+   builds as a whole is not published, and nothing here obliges us to publish
+   it.
+
+4. No other rights.
+
+   No rights are granted beyond clauses 1 and 2. In particular this licence
+   gives you no right to use the names of the project or of its authors to
+   endorse or promote anything, or to present a build as official when it is
+   not.
+
+5. Components under other licences.
+
+   These builds include material written by others. The accompanying notices
+   file records what that material is and where it came from. Where it carries
+   a licence of its own, that licence governs it: where that licence grants you
+   more than clauses 1 and 2 do, it governs, and nothing here is to be read as
+   cutting it down or as adding a condition to it. Passing that material on is
+   subject to what its own licence requires.
+
+   This matters for the zone server in particular, which has a default zone
+   compiled into it: 33 files, 28 of them from the ASSS 1.4.4 distribution and
+   under GPL-2.0-or-later. The zone server writes all 33 out when asked to
+   (oss-server --init-zone <folder>), and they are published in oss-server's
+   source repository as they are compiled in. Your rights in those 28 files
+   are the ones the GPL gives you, not the ones clause 2 gives you: clause 2's
+   condition that the programs be unmodified does not reach them, and you may
+   change them and pass them on under the GPL.
+
+6. No warranty.
+
+   THE PROGRAMS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. TO THE FULLEST EXTENT PERMITTED BY LAW THE AUTHORS AND COPYRIGHT
+   HOLDERS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+   ARISING FROM OR IN CONNECTION WITH THE PROGRAMS OR THEIR USE.
