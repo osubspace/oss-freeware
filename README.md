@@ -4,9 +4,9 @@
 Open SubSpace client, bot and zone server in their **Continuum-capable** flavour: programs
 that can also connect using Continuum's encryption. They are **freeware**, under their own
 licence, and **they are not open source.** The downloads are on the
-[releases page](https://github.com/DangerMouseUK/oss-freeware/releases).
+[releases page](https://github.com/osubspace/oss-freeware/releases).
 **The only official downloads of these programs are on this repository's
-[releases page](https://github.com/DangerMouseUK/oss-freeware/releases).**
+[releases page](https://github.com/osubspace/oss-freeware/releases).**
 
 ## What Open SubSpace is
 
@@ -15,9 +15,9 @@ zone server, a headless bot and the protocol library they share. The source is p
 
 | Repository | What it is | Licence |
 |---|---|---|
-| [oss-core](https://github.com/DangerMouseUK/oss-core) | The shared protocol library and the conformance suite | MIT |
-| [oss-server](https://github.com/DangerMouseUK/oss-server) | The zone server | GPL-2.0-or-later |
-| [oss-client](https://github.com/DangerMouseUK/oss-client) | The game client and the headless bot | GPL-2.0-or-later |
+| [oss-core](https://github.com/osubspace/oss-core) | The shared protocol library and the conformance suite | MIT |
+| [oss-server](https://github.com/osubspace/oss-server) | The zone server | GPL-2.0-or-later |
+| [oss-client](https://github.com/osubspace/oss-client) | The game client and the headless bot | GPL-2.0-or-later |
 
 The project's website is [osubspace.com](https://osubspace.com).
 
@@ -136,7 +136,7 @@ from are the better place. Reports about the Continuum part are welcome, but its
 how it works will not be discussed.
 
 **A security problem goes privately, not in a public issue:** use
-[Report a vulnerability](https://github.com/DangerMouseUK/oss-freeware/security/advisories/new)
+[Report a vulnerability](https://github.com/osubspace/oss-freeware/security/advisories/new)
 on this repository.
 
 ---
